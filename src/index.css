@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Orbitron', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  @apply bg-zinc-950 text-cyan-50;
+  /* Retro Grid Background Pattern */
+  background: radial-gradient(circle at 50% 50%, #080c16, #000);
+}
+
+.retro-grid {
+  background-image:
+    linear-gradient(to right, rgba(0, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(ellipse at center, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 70%);
+  -webkit-mask-image: radial-gradient(ellipse at center, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 70%);
+}
+
+.neon-text-cyan {
+  text-shadow: 0 0 5px theme('colors.cyan.400'), 0 0 10px theme('colors.cyan.600');
+}
+
+.neon-text-pink {
+  text-shadow: 0 0 5px theme('colors.pink.500'), 0 0 10px theme('colors.pink.700');
+}
+
+.neon-box-green {
+  box-shadow: 0 0 10px theme('colors.green.400'), inset 0 0 10px theme('colors.green.400');
+}
+
+.neon-box-pink {
+  box-shadow: 0 0 10px theme('colors.pink.500'), inset 0 0 10px theme('colors.pink.500');
+}
